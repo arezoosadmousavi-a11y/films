@@ -168,35 +168,7 @@
             margin: 100px;
         }
 
-        @media (max-width: 800px) {
-            header {
-                padding: 15px 20px;
-                flex-direction: column;
-            }
 
-            header h1 {
-                margin: 0;
-            }
-
-            header nav {
-                justify-content: center;
-                gap: 12px 18px;
-            }
-
-            header a {
-                font-size: 16px;
-            }
-
-            .search {
-                padding: 0 20px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            header nav {
-                flex-direction: column;
-            }
-        }
 
 
                 body {
@@ -275,35 +247,7 @@
             margin: 100px;
         }
 
-        @media (max-width: 800px) {
-            header {
-                padding: 15px 20px;
-                flex-direction: column;
-            }
 
-            header h1 {
-                margin: 0;
-            }
-
-            header nav {
-                justify-content: center;
-                gap: 12px 18px;
-            }
-
-            header a {
-                font-size: 16px;
-            }
-
-            .search {
-                padding: 0 20px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            header nav {
-                flex-direction: column;
-            }
-        }
             body {
         background-color: #1C1C2B;
         font-family: Tahoma, Arial, sans-serif;
@@ -356,35 +300,8 @@
     margin-top:  auto;
 }
 
-        @media (max-width: 800px) {
-            header {
-                padding: 15px 20px;
-                flex-direction: column;
-            }
 
-            header h1 {
-                margin: 0;
-            }
 
-            header nav {
-                justify-content: center;
-                gap: 12px 18px;
-            }
-
-            header a {
-                font-size: 16px;
-            }
-
-            .search {
-                padding: 0 20px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            header nav {
-                flex-direction: column;
-            }
-        }
         button{text-align: center; background-color: #D9A441; color: black; font-weight: normal; justify-content: center; border: 0px; border-radius: 10px;}
 
 
@@ -666,32 +583,6 @@
             margin: 100px;
         }
         footer{margin-top: auto;}
-
-        @media (max-width: 800px) {
-            header {
-                padding: 15px 20px;
-                flex-direction: column;
-            }
-
-            header h1 {
-                margin: 0;
-            }
-
-            header nav {
-                justify-content: center;
-                gap: 12px 18px;
-            }
-
-            header a {
-                font-size: 16px;
-            }
-
-            .search {
-                padding: 0 20px;
-            }
-        }
-
-
         
     table {
       margin: 30px auto;
@@ -716,7 +607,3 @@
   td {
       background-color: #29293B;
   }
-
-
-
-
